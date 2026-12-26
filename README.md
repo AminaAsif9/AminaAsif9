@@ -2,7 +2,9 @@
 I'm Amina, a Computer Science graduate. I have experience in multiple AI Hackathons.
 
 🌱 I’m currently learning Machine Learning and Deep Learning
+
 🔭 I’m looking for Graduate Research Opportunities
+
 📫 How to reach me: aminaasif258@gmail.com
  
 <!--
